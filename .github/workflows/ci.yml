@@ -84,4 +84,4 @@ jobs:
           FORGEJO_TOKEN: ${{ secrets.FORGEJO_TOKEN }}
         run: |
           if [ -z "$FORGEJO_TOKEN" ]; then echo "::warning::Secret FORGEJO_TOKEN fehlt – Spiegel übersprungen"; exit 0; fi
-          git push "https://crypto:${FORGEJO_TOKEN}@git.85.190.126.179.sslip.io/crypto/pixel-world.git" HEAD:refs/heads/main
+          git push "https://crypto:${FORGEJO_TOKEN}@git.jodabreit-ai.de/crypto/pixel-world.git" HEAD:refs/heads/main
